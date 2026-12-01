@@ -326,5 +326,11 @@
       "done": true,
       "offset": 8
     }
+  },
+  "2026-12-01": {
+    "pulang": {
+      "done": false,
+      "offset": 19
+    }
   }
 }
