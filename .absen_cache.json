@@ -366,5 +366,11 @@
       "done": true,
       "offset": 18
     }
+  },
+  "2026-12-15": {
+    "masuk": {
+      "done": false,
+      "offset": 17
+    }
   }
 }
